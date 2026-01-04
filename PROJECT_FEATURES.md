@@ -1,1 +1,5 @@
 "# Implemented Features" 
+"## T-4: Implement Payment Page" 
+"This task involves user payment with bkash, nagad, card." 
+"**Status: Implemented**" 
+"" 
